@@ -1,0 +1,28 @@
+{
+  "name": "ipfs-telegraph",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Minimal Telegraph-style editor that publishes articles to IPFS",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --configLoader bundle",
+    "build": "tsc --noEmit && vite build --configLoader bundle",
+    "preview": "vite preview --port 4173 --configLoader bundle",
+    "start": "bun server/index.ts",
+    "test": "bun test",
+    "pin:site": "bun scripts/pin-site.ts"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "blockstore-core": "^7.0.1",
+    "ipfs-unixfs-importer": "^17.1.1",
+    "multiformats": "^14.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "ipfs-unixfs-exporter": "^16.2.3",
+    "linkedom": "^0.18.14",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5"
+  }
+}
