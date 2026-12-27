@@ -1,6 +1,6 @@
 # Telegraph++
 
-> 笔记
+> telegra.ph
 
 我很喜欢Telegraph，这个项目是它的增强版
 
